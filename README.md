@@ -17,3 +17,6 @@ Winter expedition instrument panel: frost #e9f0f3, glacial sky #c5dce9, petrol #
 
 ## License
 Original game code: MIT. OpenStreetMap-derived database: ODbL 1.0. Three.js: MIT (separate notice).
+
+## Verification
+Playwright Chromium: all six vehicle selections, no acceleration before seating/start, engine start, real acceleration, steering, braking to zero, stopping engine and road recovery. Desktop 1280×800 and mobile 390×844 screenshots inspected. Published Pages returned HTTP 200; an on-road drive reached the next checkpoint (cp 2) without teleporting. Browser pageerror list empty in the six-vehicle test. Mobile graphics use static geometry batching and capped pixel ratio. Real-device frame rate remains device-dependent; QA used software WebGL.
